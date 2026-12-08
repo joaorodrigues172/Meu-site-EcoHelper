@@ -1549,18 +1549,6 @@
         </div>
       </div>
     </section>
-
-    <!-- ================= 2. GUIA DE MATERIAIS (MASTER-DETAIL) ================= -->
-    <section class="section" id="guia-materiais">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-eyebrow">Consulta Rápida &amp; Interativa</span>
-          <h2>Guia Inteligente de Materiais</h2>
-          <p>
-            Projetado conforme a preferência dos estudantes: <strong>50% preferem busca por nome</strong>, <strong>37,5% filtro por categoria</strong> e <strong>12,5% identificação visual por imagem</strong>.
-          </p>
-        </div>
-
         <div class="search-controls">
           <div class="search-input-wrapper">
             <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
